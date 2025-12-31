@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Telegram 使用指南</title>
+
+<style>
+/* ==== 奶杏 + 淡橙 + 柔灰配色 ==== */
+:root {
+    --bg: #faf7f2;
+    --card: #ffffff;
+    --border: #efe8df;
+    --text-main: #3a3a3a;
+    --text-secondary: #7a756c;
+    --accent: #e8b48c;
+    --accent-light: #f4dfd0;
+    --shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+    color: var(--text-main);
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+}
+
+/* ===== 顶部标题 ===== */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.header h1 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+.subtitle {
+    margin-top: 10px;
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+/* ===== 模块标题 ===== */
+.section-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin: 36px 0 14px;
+    color: var(--text-main);
+}
+
+/* ===== 内容卡片 ===== */
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+}
+
+.card p,
+.card li {
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+ol, ul {
+    margin: 0;
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+strong {
+    color: var(--text-main);
+    font-weight: 600;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--accent-light);
+}
+
+/* 提示框 */
+.tip {
+    background: var(--accent-light);
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-top: 12px;
+}
+
+/* CTA */
+.cta {
+    text-align: center;
+    margin-top: 50px;
+}
+.cta a {
+    padding: 12px 26px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 50px;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(232,180,140,0.3);
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <div class="header">
+        <h1>Telegram 使用指南</h1>
+        <p class="subtitle">轻盈、清晰、一步到位的现代通讯说明书</p>
+    </div>
+
+    <!-- 简介 -->
+    <div class="card">
+        <p>
+            Telegram 是一款以隐私、安全与自由著称的通讯工具。本指南将从下载、注册到进阶设置，一次讲清楚，让你顺畅上手。
+        </p>
+    </div>
+
+    <!-- Section 1 -->
+    <h2 class="section-title">1. 下载与注册</h2>
+    <div class="card">
+        <ol>
+            <li><strong>准备外区 Apple ID</strong>：iOS 需使用非中国大陆地区 ID。</li>
+            <li><strong>配置网络</strong>：建议使用美国节点，避免连接失败。</li>
+            <li><strong>准备手机号</strong>：可使用 Google Voice 或国内手机号。</li>
+            <li><strong>完成注册</strong>：输入号码 → 接收验证码 → 成功登录。</li>
+        </ol>
+    </div>
+
+    <!-- Section 2 -->
+    <h2 class="section-title">2. 验证码无法接收时</h2>
+    <div class="card">
+        <ol>
+            <li>优先切换至美国节点。</li>
+            <li>尝试不同网络环境：WiFi / 5G / 代理工具。</li>
+            <li>更换号码：如有 Google Voice，成功率更高。</li>
+        </ol>
+        <div class="tip">多数情况通过更换节点或等待片刻即可解决。</div>
+    </div>
+
+    <!-- Section 3 -->
+    <h2 class="section-title">3. 设置中文界面</h2>
+    <div class="card">
+        <ol>
+            <li>打开汉化频道：<a href="https://t.me/zh_CN/483" target="_blank">@zh_CN</a></li>
+            <li>Telegram 搜索 <code>@zh_cn</code>。</li>
+            <li>点击语言包 → 选择简体中文。</li>
+        </ol>
+    </div>
+
+    <!-- Section 4 -->
+    <h2 class="section-title">4. 添加联系人</h2>
+    <div class="card">
+        <ol>
+            <li>ID 搜索：输入 <code>@username</code>。</li>
+            <li>扫描对方二维码添加。</li>
+            <li>手机号添加（若对方开启）。</li>
+        </ol>
+    </div>
+
+    <!-- Section 5 -->
+    <h2 class="section-title">5. 频道无法显示？解除内容限制</h2>
+    <div class="card">
+        <ol>
+            <li>访问：<a href="https://web.telegram.org" target="_blank">web.telegram.org</a></li>
+            <li>手机号登录 → 输入验证码。</li>
+            <li>进入 Settings → Privacy & Security。</li>
+            <li>开启 <strong>Disable filtering</strong>。</li>
+            <li>返回 App 重新打开。</li>
+        </ol>
+        <div class="tip">iOS 常见提示 “This channel can't be displayed” 即可用此方法解决。</div>
+    </div>
+
+    <!-- Section 6 -->
+    <h2 class="section-title">6. 常见问题 FAQ</h2>
+    <div class="card">
+        <ul>
+            <li><strong>验证码收不到</strong>：尝试美国节点 + Google Voice。</li>
+            <li><strong>群组/频道限制</strong>：参考上方“解除限制”。</li>
+            <li><strong>账号保留期限</strong>：支持 1 / 3 / 6 / 12 个月。</li>
+            <li><strong>缓存管理</strong>：在“数据与存储”内清理或限制缓存。</li>
+            <li><strong>安全建议</strong>：务必开启两步验证。</li>
+        </ul>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta">
+        <a href="https://t.me/zh_CN" target="_blank">立即开始使用 Telegram</a>
+    </div>
+
+</div>
+</body>
+</html>
